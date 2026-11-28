@@ -148,6 +148,14 @@ app/build/outputs/apk/debug/app-debug.apk
 
 アプリ内の「⋯」メニューから、上記の内容を含むプライバシーポリシー本文を確認できます。
 
+## 開発への支援
+
+Pixel Tag Drawerが役に立ったと感じていただけましたら、GitHub Sponsorsを通じて開発を支援できます。
+
+1米ドルから、単発または継続的な支援が可能です。既存のMITライセンスおよび無料提供の方針は変わりません。支援は完全に任意です。
+
+[GitHub Sponsorsで開発を支援する](https://github.com/sponsors/iwadjp)
+
 ## License
 
 [MIT License](LICENSE)

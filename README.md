@@ -159,6 +159,14 @@ Diagnostic logs may contain app names or package names. Review the content befor
 
 You can read the privacy policy text, which includes the above, from the "⋯" menu inside the app.
 
+## Support development
+
+If you find Pixel Tag Drawer useful, you can support its continued development through GitHub Sponsors.
+
+One-time and monthly contributions are available, starting at $1. All existing features remain free under the MIT License, and sponsorship is entirely optional.
+
+[Support development on GitHub Sponsors](https://github.com/sponsors/iwadjp)
+
 ## License
 
 [MIT License](LICENSE)
